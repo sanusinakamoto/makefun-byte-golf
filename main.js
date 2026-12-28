@@ -1,0 +1,1 @@
+with(require('fs'))writeFileSync('/output',readFileSync('/input').map(b=>b^32*((b|32)%97<26)))
